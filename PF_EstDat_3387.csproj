@@ -49,5 +49,11 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BiblioteClases\BiblioteClases.csproj">
+      <Project>{54d600de-7750-497e-a22a-67b31d0ee02e}</Project>
+      <Name>BiblioteClases</Name>
+    </ProjectReference>
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
